@@ -307,7 +307,7 @@ export default function Slide6() {
                   </li>
                 </ol>
               </div>
-              <p className="mt-10 text-1rem font-semibold"><a href="https://designchia.com/" target="_blank" rel="noopener noreferrer">See the demo</a></p>
+              <p className="mt-10 text-1rem font-semibold"><a href="https://chia.vercel.app" target="_blank" rel="noopener noreferrer">See the demo</a></p>
             </div>
             <OptimizedImage
                 src="/image/case_studies/03/F_2.png"
